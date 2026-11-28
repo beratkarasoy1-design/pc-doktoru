@@ -3,7 +3,9 @@
   "tarih": "2026-11-28",
   "notlar": [
     "FAN sekmesi artık CPU için: Ryzen/Intel işlemciye göre hazır fan eğrileri (Sessiz / Dengeli / Performans / Tam Güç), 30-100 °C aralığı.",
-    "CPU sıcaklığı okunamadığında kaydırıcı ile önizleme; eğri tablosunu BIOS fan eğrisine girmek için kopyala / kaydet.",
+    "FAN otomatiği: eğri sıcaklık ve yüke göre kendiliğinden seçilip uygulanır — Windows soğutma ilkesi ayarlanır, fan denetimi destekliyorsa etkinleştirilir, tablo arka planda kaydedilir. Düğmeye basmak gerekmez.",
+    "Sıcaklık okunamadığında kaydırıcı ile önizleme; elle seçim için Sessiz / Dengeli / Performans / Tam Güç düğmeleri duruyor.",
+    "BAKIM sekmesindeki kartların alt sırası ile alttaki panele daha fazla boşluk bırakıldı; düğmeler artık birbirine yapışmıyor.",
     "Yeni SÜREÇLER sekmesi: belleğe göre süreç listesi, seçilenleri kapatma, gereksiz Windows servislerini (DiagTrack, SysMain, WSearch …) durdurma ve tek tuşla geri açma. Kritik sistem süreçleri korunur.",
     "Açılışta masaüstüne 'PC Doktoru' kısayolu eklenir."
   ],
@@ -11,8 +13,8 @@
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "7c48dfd793c7a272ed8449892a25df14473f2566a2437267de229b6763c30096",
-      "boyut": 13314285
+      "sha256": "21a881d5ea51e7fb8a01becc4b224d0c53b815da9e0845bf54d8ed1c8591477a",
+      "boyut": 13317964
     }
   ]
 }
