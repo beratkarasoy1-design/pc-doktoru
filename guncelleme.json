@@ -1,18 +1,17 @@
 {
-  "surum": "1.1",
+  "surum": "1.2",
   "tarih": "2026-11-28",
   "notlar": [
-    "FAN sekmesi: sıcaklık-fan eğrisi grafiği, Sessiz / Dengeli / Performans / Tam Güç profilleri.",
-    "Canlı sıcaklık, fan yüzdesi ve güç tüketimi 4 saniyede bir güncellenir; eğri üzerinde anlık nokta ve hedef fan yüzdesi görünür.",
-    "Eğri tablosunu panoya kopyala veya masaüstüne Fan_Egrisi.txt olarak kaydet.",
-    "Program açılışta güncelleme varsa güncelleme ekranını kendiliğinden açar."
+    "FAN sekmesi artık CPU için: Ryzen/Intel işlemciye göre hazır fan eğrileri (Sessiz / Dengeli / Performans / Tam Güç), 30-100 °C aralığı.",
+    "CPU sıcaklığı okunamadığında kaydırıcı ile önizleme; eğri tablosunu BIOS fan eğrisine girmek için kopyala / kaydet.",
+    "Yeni SÜREÇLER sekmesi: belleğe göre süreç listesi, seçilenleri kapatma, gereksiz Windows servislerini (DiagTrack, SysMain, WSearch …) durdurma ve tek tuşla geri açma. Kritik sistem süreçleri korunur."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "de6a8a224305335a2000a148c4624e97ac7839068909de1565cbc6aa90f66ed2",
-      "boyut": 13160572
+      "sha256": "d31da5990a82777611b3a07decf384b2829b8747654256d173e1c08528870ab7",
+      "boyut": 13309903
     }
   ]
 }
