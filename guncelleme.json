@@ -4,14 +4,15 @@
   "notlar": [
     "FAN sekmesi artık CPU için: Ryzen/Intel işlemciye göre hazır fan eğrileri (Sessiz / Dengeli / Performans / Tam Güç), 30-100 °C aralığı.",
     "CPU sıcaklığı okunamadığında kaydırıcı ile önizleme; eğri tablosunu BIOS fan eğrisine girmek için kopyala / kaydet.",
-    "Yeni SÜREÇLER sekmesi: belleğe göre süreç listesi, seçilenleri kapatma, gereksiz Windows servislerini (DiagTrack, SysMain, WSearch …) durdurma ve tek tuşla geri açma. Kritik sistem süreçleri korunur."
+    "Yeni SÜREÇLER sekmesi: belleğe göre süreç listesi, seçilenleri kapatma, gereksiz Windows servislerini (DiagTrack, SysMain, WSearch …) durdurma ve tek tuşla geri açma. Kritik sistem süreçleri korunur.",
+    "Açılışta masaüstüne 'PC Doktoru' kısayolu eklenir."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "d31da5990a82777611b3a07decf384b2829b8747654256d173e1c08528870ab7",
-      "boyut": 13309903
+      "sha256": "7c48dfd793c7a272ed8449892a25df14473f2566a2437267de229b6763c30096",
+      "boyut": 13314285
     }
   ]
 }
