@@ -1,6 +1,6 @@
 {
   "surum": "1.2",
-  "tarih": "2026-11-28",
+  "tarih": "2026-11-29",
   "notlar": [
     "FAN sekmesi artık CPU için: Ryzen/Intel işlemciye göre hazır fan eğrileri (Sessiz / Dengeli / Performans / Tam Güç), 30-100 °C aralığı.",
     "FAN sekmesi artık fanı GERÇEKTEN ayarlıyor: ASUS fan servisi (AsusFanControlService) üzerinden eğri doğrudan anakart fan denetimine yazılır, hızı servis sıcaklığa göre kendisi ayarlar. Pompa fanlarına dokunulmaz, kasa fanları kendi ayarında bırakılır.",
@@ -8,14 +8,19 @@
     "FAN sekmesindeki yazılar yeniden yerleştirildi: taşan/üst üste binen etiketler düzeltildi, eğri açıklamaları daha yumuşak hale getirildi.",
     "BAKIM sekmesindeki kartların alt sırası ile alttaki panele daha fazla boşluk bırakıldı; düğmeler artık birbirine yapışmıyor.",
     "Yeni SÜREÇLER sekmesi: belleğe göre süreç listesi, seçilenleri kapatma, gereksiz Windows servislerini (DiagTrack, SysMain, WSearch …) durdurma ve tek tuşla geri açma. Kritik sistem süreçleri korunur.",
-    "Açılışta masaüstüne 'PC Doktoru' kısayolu eklenir."
+    "Açılışta masaüstüne 'PC Doktoru' kısayolu eklenir.",
+    "FAN sekmesine 'KENDİ EĞRİM' eklendi: grafikteki noktaları fareyle sürükleyerek kendi fan eğrini çiz, bıraktığında otomatik fana yazılır.",
+    "Oyun modunda RAM kısıtlama: yüksek bellek tüketen arka plan süreçleri tek tuşla kapatılır; SÜREÇLER sekmesine 'Gereksizleri Otomatik Kapat' düğmesi eklendi.",
+    "RAM hızı artık EXPO/XMP ile yapılandırılmış gerçek hızı (ConfiguredClockSpeed) okur; 6000 MT/s bellek 4800 görünmez.",
+    "Güncellemeler penceresindeki GitHub deposu alanı kaldırıldı; program kendi deposunu kullanır.",
+    "Sol alta Discord bağlantısı ve 'PC açılınca otomatik başlat' anahtarı eklendi; otomatik başlatma kapatılabilir."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "64ddb8d37a0a0f1430aab7b9f50268a8b4ceb19ff8b9bf3f1672f843c86ed5fd",
-      "boyut": 13327363
+      "sha256": "3c201a542195bec29ad02a44663edf217f294c131df19fd4049e14a7787675ef",
+      "boyut": 13514723
     }
   ]
 }
