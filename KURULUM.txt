@@ -1,0 +1,14 @@
+PC DOKTORU - KURULUM
+=====================
+
+1. PC-Doktoru.exe dosyasini istedigin klasore cikar.
+2. Cift tikla. Windows yonetici izni soracak -> Evet.
+3. SmartScreen 'Bilinmeyen yayinci' derse:
+   Daha fazla bilgi -> Yine de calistir.
+
+Guncellemeler:
+  Program, Guncellemeler bolumunde GitHub deposunu kontrol eder.
+  Depo ayarliysa adres: https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe
+
+Not: Bu program sistem ayarlarini degistirir (DNS, ag, guc plani).
+Onay pencerelerini okuyarak kullan.

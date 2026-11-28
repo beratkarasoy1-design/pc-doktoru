@@ -1,0 +1,22 @@
+{
+  "surum": "1.0",
+  "tarih": "2026-11-28",
+  "notlar": [
+    "İlk genel sürüm.",
+    "Sekmeli arayüz: BAKIM, OYUN, ANALİZ ve NVIDIA.",
+    "RAM temizliği düzeltildi: yönetici ayrıcalıkları gerçekten açılıyor, bekleme listesi (standby) temizleniyor, kritik süreçler korunuyor.",
+    "Oyun profilleri (Düşük / Orta / Yüksek) ve Nihai Performans modu.",
+    "Oyun Modu, Game DVR kapatma, HAGS, MMCSS yüksek öncelik, ağ gecikmesi, fare ivmesi, GPU tercihi ve Xbox arka plan ayarları.",
+    "Sistem analizi: 0-100 donanım puanı, darboğaz tespiti, önerilen profil ve masaüstüne kaydedilen rapor.",
+    "NVIDIA sekmesi: sürücü sürümü, güç sınırı, kalıcılık modu, Denetim Masası.",
+    "Güncellemeler GitHub deposundan okunur."
+  ],
+  "dosyalar": [
+    {
+      "yol": "PC-Doktoru.exe",
+      "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
+      "sha256": "479cc8d8ea4551a1966adb596681bcf2014220c3bba8c461e0d0094f6ea0597f",
+      "boyut": 13148844
+    }
+  ]
+}
