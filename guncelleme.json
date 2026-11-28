@@ -3,8 +3,9 @@
   "tarih": "2026-11-28",
   "notlar": [
     "FAN sekmesi artık CPU için: Ryzen/Intel işlemciye göre hazır fan eğrileri (Sessiz / Dengeli / Performans / Tam Güç), 30-100 °C aralığı.",
-    "FAN otomatiği: eğri sıcaklık ve yüke göre kendiliğinden seçilip uygulanır — Windows soğutma ilkesi ayarlanır, fan denetimi destekliyorsa etkinleştirilir, tablo arka planda kaydedilir. Düğmeye basmak gerekmez.",
-    "Sıcaklık okunamadığında kaydırıcı ile önizleme; elle seçim için Sessiz / Dengeli / Performans / Tam Güç düğmeleri duruyor.",
+    "FAN sekmesi artık fanı GERÇEKTEN ayarlıyor: ASUS fan servisi (AsusFanControlService) üzerinden eğri doğrudan anakart fan denetimine yazılır, hızı servis sıcaklığa göre kendisi ayarlar. Pompa fanlarına dokunulmaz, kasa fanları kendi ayarında bırakılır.",
+    "Eğri grafiğin altında canlı fan yüzdeleri görünür; Sessiz / Dengeli / Performans / Tam Güç tek tıkla fana yazılır, OTOMATİK MOD açılışta kendiliğinden uygular ve hiçbir düğmeye basmak gerekmez.",
+    "FAN sekmesindeki yazılar yeniden yerleştirildi: taşan/üst üste binen etiketler düzeltildi, eğri açıklamaları daha yumuşak hale getirildi.",
     "BAKIM sekmesindeki kartların alt sırası ile alttaki panele daha fazla boşluk bırakıldı; düğmeler artık birbirine yapışmıyor.",
     "Yeni SÜREÇLER sekmesi: belleğe göre süreç listesi, seçilenleri kapatma, gereksiz Windows servislerini (DiagTrack, SysMain, WSearch …) durdurma ve tek tuşla geri açma. Kritik sistem süreçleri korunur.",
     "Açılışta masaüstüne 'PC Doktoru' kısayolu eklenir."
@@ -13,8 +14,8 @@
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "21a881d5ea51e7fb8a01becc4b224d0c53b815da9e0845bf54d8ed1c8591477a",
-      "boyut": 13317964
+      "sha256": "64ddb8d37a0a0f1430aab7b9f50268a8b4ceb19ff8b9bf3f1672f843c86ed5fd",
+      "boyut": 13327363
     }
   ]
 }
