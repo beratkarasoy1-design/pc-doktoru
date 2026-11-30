@@ -1,20 +1,17 @@
 {
-  "surum": "1.3",
+  "surum": "1.4",
   "tarih": "2026-11-30",
   "notlar": [
-    "BAKIM > DNS & İnternet > 'GoodbyeDPI Onarımı' artık programın kendi GoodbyeDPI dosyalarını kuruyor; ayrıca indirmek gerekmiyor.",
-    "GoodbyeDPI arka planda Windows servisi olarak çalışır: konsol penceresi açılmaz, program kapansa da engellemeyi sürdürür.",
-    "Servis, Discord gibi engellenen siteler için ayarlı gelir: -5 --set-ttl 3 --dns-addr 77.88.8.8 --dns-port 1253.",
-    "GoodbyeDPI çökerse Windows 5 / 15 / 60 saniye arayla kendisi yeniden başlatır; PC açılışında otomatik başlar.",
-    "Servis silinmiş ya da eski ayarla kurulmuşsa onarım tek tuşla yeniden kurar ve doğru ayara çevirir.",
-    "DNS 1253 portunu kullanan onarımda takılma giderildi."
+    "DNS & İnternet menüsüne 'GoodbyeDPI'ı Kaldır' eklendi: istemeyenler kurulan servisi ve Program Files klasörünü tek tuşla silebilir.",
+    "Kaldırma servisi durdurup GoodbyeDPI ve WinDivert servislerini siler, dosyaları temizler; geriye hiçbir kalıntı bırakmaz.",
+    "Kaldırma sonrası DNS ayarların değişmez; internet normal çalışmaya devam eder ve 'GoodbyeDPI Onarımı' ile tekrar kurabilirsin."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "106f183cb594436921f680aaf3ee0c8b027cea9102e5b3267d43e2a921c86582",
-      "boyut": 13840381
+      "sha256": "f3ae550fe07dce17bb13af41ab89147aeaa3b96240cd6bbfc9a93b5f19da4dc9",
+      "boyut": 13842129
     }
   ]
 }

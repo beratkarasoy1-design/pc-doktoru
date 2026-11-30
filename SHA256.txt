@@ -1,3 +1,3 @@
-106f183cb594436921f680aaf3ee0c8b027cea9102e5b3267d43e2a921c86582  PC-Doktoru.exe
-boyut: 13840381 bayt (13.2 MB)
-sürüm: 1.3
+f3ae550fe07dce17bb13af41ab89147aeaa3b96240cd6bbfc9a93b5f19da4dc9  PC-Doktoru.exe
+boyut: 13842129 bayt (13.2 MB)
+sürüm: 1.4
