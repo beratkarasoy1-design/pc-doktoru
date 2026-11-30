@@ -1,17 +1,16 @@
 {
-  "surum": "1.4",
+  "surum": "1.5",
   "tarih": "2026-11-30",
   "notlar": [
-    "DNS & İnternet menüsüne 'GoodbyeDPI'ı Kaldır' eklendi: istemeyenler kurulan servisi ve Program Files klasörünü tek tuşla silebilir.",
-    "Kaldırma servisi durdurup GoodbyeDPI ve WinDivert servislerini siler, dosyaları temizler; geriye hiçbir kalıntı bırakmaz.",
-    "Kaldırma sonrası DNS ayarların değişmez; internet normal çalışmaya devam eder ve 'GoodbyeDPI Onarımı' ile tekrar kurabilirsin."
+    "Güncelleme kurulup yeni sürüm açılınca eski sürümün dosyaları otomatik silinir: önceki güncelleme paketleri ve program klasöründe kalan eski EXE / yedek dosyalar temizlenir.",
+    "Temizlik kaynak koddan çalıştırıldığında hiçbir dosyayı silmez; kaynak kodu ve çalışma klasörü olduğu gibi kalır."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "f3ae550fe07dce17bb13af41ab89147aeaa3b96240cd6bbfc9a93b5f19da4dc9",
-      "boyut": 13842129
+      "sha256": "a359c3b1e42943a63e081ccbd87638d1a48e0c5914e4c9afbf107a583a8bb846",
+      "boyut": 13844068
     }
   ]
 }
