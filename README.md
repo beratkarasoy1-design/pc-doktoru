@@ -4,7 +4,7 @@ Windows 10 / 11 için sistem bakım, oyun optimizasyonu ve analiz aracı.
 
 ## İndir
 
-[Son sürüm (v1.2)](https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest) → `PC-Doktoru.exe`
+[Son sürüm (v1.3)](https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest) → `PC-Doktoru.exe`
 
 1. İndir, istediğin klasöre çıkar.
 2. Çift tıkla, Windows yönetici izni soracak → **Evet**.

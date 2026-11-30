@@ -1,26 +1,20 @@
 {
-  "surum": "1.2",
-  "tarih": "2026-11-29",
+  "surum": "1.3",
+  "tarih": "2026-11-30",
   "notlar": [
-    "FAN sekmesi artık CPU için: Ryzen/Intel işlemciye göre hazır fan eğrileri (Sessiz / Dengeli / Performans / Tam Güç), 30-100 °C aralığı.",
-    "FAN sekmesi artık fanı GERÇEKTEN ayarlıyor: ASUS fan servisi (AsusFanControlService) üzerinden eğri doğrudan anakart fan denetimine yazılır, hızı servis sıcaklığa göre kendisi ayarlar. Pompa fanlarına dokunulmaz, kasa fanları kendi ayarında bırakılır.",
-    "Eğri grafiğin altında canlı fan yüzdeleri görünür; Sessiz / Dengeli / Performans / Tam Güç tek tıkla fana yazılır, OTOMATİK MOD açılışta kendiliğinden uygular ve hiçbir düğmeye basmak gerekmez.",
-    "FAN sekmesindeki yazılar yeniden yerleştirildi: taşan/üst üste binen etiketler düzeltildi, eğri açıklamaları daha yumuşak hale getirildi.",
-    "BAKIM sekmesindeki kartların alt sırası ile alttaki panele daha fazla boşluk bırakıldı; düğmeler artık birbirine yapışmıyor.",
-    "Yeni SÜREÇLER sekmesi: belleğe göre süreç listesi, seçilenleri kapatma, gereksiz Windows servislerini (DiagTrack, SysMain, WSearch …) durdurma ve tek tuşla geri açma. Kritik sistem süreçleri korunur.",
-    "Açılışta masaüstüne 'PC Doktoru' kısayolu eklenir.",
-    "FAN sekmesine 'KENDİ EĞRİM' eklendi: grafikteki noktaları fareyle sürükleyerek kendi fan eğrini çiz, bıraktığında otomatik fana yazılır.",
-    "Oyun modunda RAM kısıtlama: yüksek bellek tüketen arka plan süreçleri tek tuşla kapatılır; SÜREÇLER sekmesine 'Gereksizleri Otomatik Kapat' düğmesi eklendi.",
-    "RAM hızı artık EXPO/XMP ile yapılandırılmış gerçek hızı (ConfiguredClockSpeed) okur; 6000 MT/s bellek 4800 görünmez.",
-    "Güncellemeler penceresindeki GitHub deposu alanı kaldırıldı; program kendi deposunu kullanır.",
-    "Sol alta Discord bağlantısı ve 'PC açılınca otomatik başlat' anahtarı eklendi; otomatik başlatma kapatılabilir."
+    "BAKIM > DNS & İnternet > 'GoodbyeDPI Onarımı' artık programın kendi GoodbyeDPI dosyalarını kuruyor; ayrıca indirmek gerekmiyor.",
+    "GoodbyeDPI arka planda Windows servisi olarak çalışır: konsol penceresi açılmaz, program kapansa da engellemeyi sürdürür.",
+    "Servis, Discord gibi engellenen siteler için ayarlı gelir: -5 --set-ttl 3 --dns-addr 77.88.8.8 --dns-port 1253.",
+    "GoodbyeDPI çökerse Windows 5 / 15 / 60 saniye arayla kendisi yeniden başlatır; PC açılışında otomatik başlar.",
+    "Servis silinmiş ya da eski ayarla kurulmuşsa onarım tek tuşla yeniden kurar ve doğru ayara çevirir.",
+    "DNS 1253 portunu kullanan onarımda takılma giderildi."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "bf27e69f8cfd0319cc56eab29c2a5c9c1c654d0697ef56e552c81f2cdba73f0d",
-      "boyut": 13515657
+      "sha256": "106f183cb594436921f680aaf3ee0c8b027cea9102e5b3267d43e2a921c86582",
+      "boyut": 13840381
     }
   ]
 }
