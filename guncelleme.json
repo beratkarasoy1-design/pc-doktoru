@@ -1,16 +1,17 @@
 {
-  "surum": "1.5",
-  "tarih": "2026-11-30",
+  "surum": "1.6",
+  "tarih": "2026-12-02",
   "notlar": [
-    "Güncelleme kurulup yeni sürüm açılınca eski sürümün dosyaları otomatik silinir: önceki güncelleme paketleri ve program klasöründe kalan eski EXE / yedek dosyalar temizlenir.",
-    "Temizlik kaynak koddan çalıştırıldığında hiçbir dosyayı silmez; kaynak kodu ve çalışma klasörü olduğu gibi kalır."
+    "GoodbyeDPI artık sadece engelli sitelerde (Discord, YouTube, X, Instagram, Reddit, Telegram...) paket parçalar; diğer tüm trafiğe dokunmaz.",
+    "DNS yönlendirmesi Cloudflare'e (1.1.1.1) alındı; Battlefield 6 gibi oyunlarda 0:85009S/1:85009S oturum kopmasına yol açan DNS değişimi ve gereksiz paket müdahalesi bitti.",
+    "Yeni 'turkiye-blacklist.txt' listesi programla birlikte kurulur; listeye satır ekleyerek yeni siteler eklenebilir."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "a359c3b1e42943a63e081ccbd87638d1a48e0c5914e4c9afbf107a583a8bb846",
-      "boyut": 13844068
+      "sha256": "18238d02a60e0be7c48c8e9cf2157a3a9b2cf672b9c5d2df5d79c5a9853e4d20",
+      "boyut": 13845119
     }
   ]
 }
