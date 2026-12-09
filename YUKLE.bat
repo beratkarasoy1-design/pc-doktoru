@@ -25,7 +25,7 @@ if not exist .git (
   "%GIT%" init -b main || exit /b 1
 )
 "%GIT%" add -A || exit /b 1
-"%GIT%" commit -m "PC Doktoru 1.6" || echo (degisiklik yok, devam)
+"%GIT%" commit -m "PC Doktoru 1.6.1" || echo (degisiklik yok, devam)
 "%GIT%" remote remove origin >nul 2>&1
 "%GIT%" remote add origin https://github.com/%DEPO%.git || exit /b 1
 echo.
@@ -39,6 +39,6 @@ if errorlevel 1 (
 )
 echo.
 echo KOD YUKLENDI. Simdi surum yayinla (Release):
-echo   https://github.com/%DEPO%/releases/new?tag=v1.6
-start "" "https://github.com/%DEPO%/releases/new?tag=v1.6"
+echo   https://github.com/%DEPO%/releases/new?tag=v1.6.1
+start "" "https://github.com/%DEPO%/releases/new?tag=v1.6.1"
 pause
