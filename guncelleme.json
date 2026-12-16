@@ -1,23 +1,20 @@
 {
-  "surum": "1.6.1",
-  "tarih": "2026-12-09",
+  "surum": "1.6.2",
+  "tarih": "2026-12-16",
   "notlar": [
-    "GoodbyeDPI onarımı artık tek bir moda bağlı değil: sırayla 6 farklı modu dener, Discord'a gerçek HTTPS isteği atar ve çalışan modu seçer.",
-    "Çalışan mod kaydedilir; sonraki onarımda ve bilgisayar açılışında önce o mod kullanılır.",
-    "Discord testi artık yalnızca TCP bağlantısına bakmıyor; TLS el sıkışmasını da sınar. Böylece DPI engeli gizli kalmaz.",
-    "Varsayılan mod '-9' oldu; eski '-5 --set-ttl 3' ayarının otomatik TTL ile çakışması giderildi.",
-    "DNS yönlendirmesi varsayılan olarak kapalı: sistem DNS'i kullanılır. 1.1.1.1 engellenirse internet tamamen kesilmez.",
-    "Site listesi (blacklist) bir modda çalışmazsa program listesiz modu da dener.",
-    "Hiçbir mod çalışmazsa Killer/Intel ağ yazılımı, antivirüs ve VPN/WARP için uyarı gösterilir.",
-    "Ekran kartı adı düzeltmesi: yalnızca sistemde takılı ve çalışan kart gösterilir; klon Windows'tan kalan eski kart kaydı yok sayılır.",
-    "Sürüm 1.6.1."
+    "GoodbyeDPI artık interneti kesmiyor: her mod hem genel internet hem Discord testinden geçmeden kabul edilmiyor.",
+    "Onarım önce eski GoodbyeDPI'ı durdurur, DNS'i otomatiğe alır ve internetin çalıştığını doğrular.",
+    "Hiçbir mod çalışmazsa GoodbyeDPI kapalı bırakılır ve internet geri verilir; program interneti bozuk bırakmaz.",
+    "Riskli presetler (-9, -5) yerine güvenli paket parçalama ayarları kullanılıyor: DNS zorlaması, --auto-ttl ve QUIC engelleme kaldırıldı.",
+    "DNS & İnternet menüsüne 'İnterneti Kurtar' eklendi: tek tuşla GoodbyeDPI durur, DNS otomatiğe döner, internet test edilir.",
+    "Sürüm 1.6.2."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "f6ea277ab2de4f1822b84ba8b90473efd85e2c669c345d282033baaa17cd2fdc",
-      "boyut": 13847890
+      "sha256": "d82ed8759122eb3be35b2b22061752521933a94124f0b41c96b5e77ccb5ecbe0",
+      "boyut": 14747018
     }
   ]
 }
