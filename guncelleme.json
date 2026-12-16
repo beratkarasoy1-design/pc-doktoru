@@ -1,19 +1,17 @@
 {
-  "surum": "1.6.3",
+  "surum": "1.6.4",
   "tarih": "2026-12-16",
   "notlar": [
-    "Hata olursa günlük dosyasına kaydediliyor: %LOCALAPPDATA%\\PCDoktoru\\loglar\\pc-doktoru.log",
-    "DNS & İnternet menüsüne 'Günlük Dosyasını Aç' eklendi; sorun olursa bu dosyayı paylaşman yeterli.",
-    "Onarım ve İnterneti Kurtar başında ve sonunda servis, DNS, proxy ve işletim sistemi bilgileri günlüğe yazılır; beklenmeyen hatalar tüm ayrıntısıyla kaydedilir.",
-    "İnterneti Kurtar artık elle başlatılan goodbyedpi.exe'yi de kapatır, WinDivert servisini durdurur ve proxy ayarlarını temizler.",
-    "Sürüm 1.6.3."
+    "GoodbyeDPI varsayılan ayarı geliştiricinin PC'sinde sorunsuz çalışan ayarla aynı yapıldı: -5 --set-ttl 3 + site listesi.",
+    "Onarım önce bu ayarı dener; hem genel internet hem Discord çalışırsa onu kullanır. Çalışmazsa diğer güvenli modlara geçer.",
+    "Sürüm 1.6.4."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "caa1f93236f7e8849b96a18d7ff892c39dc6c021a78f37de5f2ebb906239cc91",
-      "boyut": 14750715
+      "sha256": "2a6d7f71266b96f95414552991afad1e8a205d80f5cf5bc92246520f20d9f157",
+      "boyut": 14751109
     }
   ]
 }
