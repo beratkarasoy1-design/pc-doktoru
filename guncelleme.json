@@ -1,20 +1,19 @@
 {
-  "surum": "1.6.2",
+  "surum": "1.6.3",
   "tarih": "2026-12-16",
   "notlar": [
-    "GoodbyeDPI artık interneti kesmiyor: her mod hem genel internet hem Discord testinden geçmeden kabul edilmiyor.",
-    "Onarım önce eski GoodbyeDPI'ı durdurur, DNS'i otomatiğe alır ve internetin çalıştığını doğrular.",
-    "Hiçbir mod çalışmazsa GoodbyeDPI kapalı bırakılır ve internet geri verilir; program interneti bozuk bırakmaz.",
-    "Riskli presetler (-9, -5) yerine güvenli paket parçalama ayarları kullanılıyor: DNS zorlaması, --auto-ttl ve QUIC engelleme kaldırıldı.",
-    "DNS & İnternet menüsüne 'İnterneti Kurtar' eklendi: tek tuşla GoodbyeDPI durur, DNS otomatiğe döner, internet test edilir.",
-    "Sürüm 1.6.2."
+    "Hata olursa günlük dosyasına kaydediliyor: %LOCALAPPDATA%\\PCDoktoru\\loglar\\pc-doktoru.log",
+    "DNS & İnternet menüsüne 'Günlük Dosyasını Aç' eklendi; sorun olursa bu dosyayı paylaşman yeterli.",
+    "Onarım ve İnterneti Kurtar başında ve sonunda servis, DNS, proxy ve işletim sistemi bilgileri günlüğe yazılır; beklenmeyen hatalar tüm ayrıntısıyla kaydedilir.",
+    "İnterneti Kurtar artık elle başlatılan goodbyedpi.exe'yi de kapatır, WinDivert servisini durdurur ve proxy ayarlarını temizler.",
+    "Sürüm 1.6.3."
   ],
   "dosyalar": [
     {
       "yol": "PC-Doktoru.exe",
       "url": "https://github.com/beratkarasoy1-design/pc-doktoru/releases/latest/download/PC-Doktoru.exe",
-      "sha256": "d82ed8759122eb3be35b2b22061752521933a94124f0b41c96b5e77ccb5ecbe0",
-      "boyut": 14747018
+      "sha256": "caa1f93236f7e8849b96a18d7ff892c39dc6c021a78f37de5f2ebb906239cc91",
+      "boyut": 14750715
     }
   ]
 }
